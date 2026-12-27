@@ -3,16 +3,21 @@
 # Applied Motor Control: A Guide for Practitioners
 
 **Ovande Furtado Jr., Ph.D.** · California State University, Northridge<br>
-First Edition · 2026
+First Edition · 2026<br>
+**Web page:** [drfurtado.github.io/applied-motor-control](https://drfurtado.github.io/applied-motor-control/)
 
 A practitioner-focused guide to how the nervous system produces movement, how perception shapes action, and how control differs in people with movement disorders, across the lifespan, and in elite performers. From locomotion to singing, each chapter translates motor control research into reasoning for coaches, clinicians, trainers, and teachers.
 
 <p align="center"><i>In loving memory of my mother, Jeny Ferreira Furtado (1933–2024), who believed in every step I took, including the ones that led to this book.</i></p>
 
-> **How to read it.** The full text is free for students enrolled in courses that use this book. Students open it from the link in their course's Canvas page.<br>
-> Instructors who would like to use the book can contact the author at [ovande.furtado@csun.edu](mailto:ovande.furtado@csun.edu).
+## For students
 
-**On this page:** [Contents](#contents) · [Companion resources](#companion-resources) · [Preface](#preface) · [How to cite](#how-to-cite)
+> [!IMPORTANT]
+> **Taking a course that uses this book? The full text is already free for you.** Open your course in Canvas and click the textbook link there. The book, the Movement Labs, and the study app all open from that link, and your browser remembers you until the end of the term.
+
+**Instructors** who would like to use the book can contact the author at [ovande.furtado@csun.edu](mailto:ovande.furtado@csun.edu).
+
+**On this page:** [For students](#for-students) · [Contents](#contents) · [Companion resources](#companion-resources) · [Preface](#preface) · [About the author](#about-the-author) · [How to cite](#how-to-cite)
 
 ## Contents
 
@@ -334,11 +339,17 @@ The book uses two kinds of figures. Diagrams and data charts were drawn by the a
 
 *Ovande Furtado Jr., Ph.D.* *Los Angeles, CA* *2026*
 
+## About the author
+
+Ovande Furtado Jr., Ph.D., is an Associate Professor of Kinesiology at California State University, Northridge. He earned a B.A. in Physical Education from the Federal University of Paraná in Brazil and an M.S. and Ph.D. in Motor Behavior from the University of Pittsburgh. He has taught motor behavior and statistics at the university level since 2007, first at Eastern Illinois University and, since 2013, at CSUN. His research looks at how children develop and are assessed in fundamental movement skills, and at how artificial intelligence can make movement assessment more objective and useful for teachers and coaches. He is also the author of *Applied Motor Learning: A Guide for Practitioners*.
+
+**Academic website:** [drfurtado.github.io/site](https://drfurtado.github.io/site/)
+
 ## How to cite
 
 **APA**
 
-> Furtado, O., Jr. (2026). *Applied motor control: A guide for practitioners* (1st ed.). https://github.com/drfurtado/applied-motor-control
+> Furtado, O., Jr. (2026). *Applied motor control: A guide for practitioners* (1st ed.). https://drfurtado.github.io/applied-motor-control/
 
 **BibTeX**
 
@@ -349,7 +360,7 @@ The book uses two kinds of figures. Diagrams and data charts were drawn by the a
   year      = {2026},
   edition   = {1},
   note      = {Online textbook},
-  url       = {https://github.com/drfurtado/applied-motor-control}
+  url       = {https://drfurtado.github.io/applied-motor-control/}
 }
 ```
 
