@@ -7,7 +7,7 @@ First Edition · 2026
 
 A practitioner-focused guide to how the nervous system produces movement, how perception shapes action, and how control differs in people with movement disorders, across the lifespan, and in elite performers. From locomotion to singing, each chapter translates motor control research into reasoning for coaches, clinicians, trainers, and teachers.
 
-<p align="center"><i>In loving memory of my mother, Jeny Ferreira Furtado (1925–2024), who believed in every step I took, including the ones that led to this book.</i></p>
+<p align="center"><i>In loving memory of my mother, Jeny Ferreira Furtado (1933–2024), who believed in every step I took, including the ones that led to this book.</i></p>
 
 > **How to read it.** The full text is free for students enrolled in courses that use this book. Students open it from the link in their course's Canvas page.<br>
 > Instructors who would like to use the book can contact the author at [ovande.furtado@csun.edu](mailto:ovande.furtado@csun.edu).
