@@ -296,7 +296,7 @@ Motor control is the study of that system. It asks how the nervous system turns 
 
 ### How This Book Relates to Applied Motor Learning
 
-This book stands on its own. Its author has also written *Applied Motor Learning: A Guide to Practitioners* (Furtado, 2026), a textbook for courses in motor learning, and this book refers to it occasionally. That book asks how people acquire skills and how practitioners should design practice, feedback, and instruction. This book asks how the system produces movement in the first place, and what a practitioner should do when that system works brilliantly or breaks down. Topics that belong to motor learning (attention, memory, practice design, feedback, and the learning side of neural plasticity and perception) are treated briefly here, with pointers to *Applied Motor Learning* for readers who want more.
+This book stands on its own. Its author has also written *Applied Motor Learning: A Guide to Practitioners* (Furtado, 2025), a textbook for courses in motor learning, and this book refers to it occasionally. That book asks how people acquire skills and how practitioners should design practice, feedback, and instruction. This book asks how the system produces movement in the first place, and what a practitioner should do when that system works brilliantly or breaks down. Topics that belong to motor learning (attention, memory, practice design, feedback, and the learning side of neural plasticity and perception) are treated briefly here, with pointers to *Applied Motor Learning* for readers who want more.
 
 ### How This Book Is Organized
 
