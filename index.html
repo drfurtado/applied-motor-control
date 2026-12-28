@@ -87,8 +87,7 @@ footer{font:.85rem system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut
   Open your course in Canvas and click the textbook link there. The book, the Movement Labs,
   and the study app all open from that link, and your browser remembers you until the end of the term.</p>
 </section>
-<p class="instructors"><b>Instructors</b> who would like to use the book can contact the author at
-<a href="mailto:ovande.furtado@csun.edu">ovande.furtado@csun.edu</a>.</p>
+<p class="instructors"><b>Instructors</b> who would like to use the book can <a href="#" class="mail" data-u="ovande.furtado" data-d="csun.edu">email the author</a>.</p>
 
 <nav class="jump" aria-label="On this page">
   <a href="#students">For students</a><a href="#contents">Contents</a><a href="#companion">Companion resources</a><a href="#preface">Preface</a><a href="#author">About the author</a><a href="#cite">How to cite</a>
@@ -249,6 +248,12 @@ objective and useful for teachers and coaches. He is also the author of <i>Appli
 <footer>© 2026 Ovande Furtado Jr. · All rights reserved</footer>
 </div>
 <script>
+document.querySelectorAll('a.mail').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.location.href = 'mai' + 'lto:' + a.dataset.u + '@' + a.dataset.d;
+  });
+});
 document.querySelectorAll('.copy').forEach(function (b) {
   b.addEventListener('click', function () {
     var t = document.getElementById(b.dataset.copy).innerText;
